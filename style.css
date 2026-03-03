@@ -1,0 +1,53 @@
+:root {
+  color-scheme: dark;
+  --bg: #1f2330;
+  --panel: #121620;
+  --accent: #ffcc00;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  background: radial-gradient(circle at top, #2c3550 0%, var(--bg) 55%);
+  color: #f7f9ff;
+  min-height: 100vh;
+}
+
+.layout {
+  width: min(1000px, 100vw);
+  margin: 0 auto;
+  padding: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  color: var(--accent);
+}
+
+.help {
+  margin: 0;
+  opacity: 0.85;
+}
+
+canvas {
+  width: 100%;
+  border: 3px solid #f7f9ff;
+  border-radius: 12px;
+  background: #6ec6ff;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45);
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.65rem 0.9rem;
+  background: var(--panel);
+  border-radius: 8px;
+}
